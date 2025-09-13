@@ -137,18 +137,6 @@ Create a `.env` file in the project root:
 # Google API Configuration
 GOOGLE_API_KEY=your_google_api_key_here
 
-# Server Configuration
-HOST=0.0.0.0
-PORT=8000
-
-# Database Configuration (if applicable)
-DATABASE_URL=your_database_url
-
-# Other API Keys
-EXPEDIA_API_KEY=your_expedia_key
-BOOKING_API_KEY=your_booking_key
-```
-
 ### API Endpoints
 
 The unified server provides the following endpoints:
@@ -232,24 +220,3 @@ app = create_app(agent=run)
 - Update HTML structure for layout modifications
 - Add new browser integration links as needed
 
-## 📊 API Usage
-
-### Request Format
-```json
-{
-  "origin": "New York",
-  "destination": "Paris",
-  "start_date": "2024-06-01",
-  "end_date": "2024-06-10",
-  "budget": 2000
-}
-```
-
-### Response Format
-```json
-{
-  "flights": "Flight recommendations...",
-  "stay": "Accommodation suggestions...",
-  "activities": "Activity recommendations..."
-}
-```
