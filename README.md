@@ -2,6 +2,11 @@
 
 An intelligent AI-powered travel planning application that generates personalized itineraries, accommodation recommendations, and trip deals using a microservices architecture with liquid glass UI design.
 
+
+
+https://github.com/user-attachments/assets/98a3aebf-92d3-452d-b036-2202cc6eb80e
+
+
 ## ✨ Features
 
 - **AI-Powered Planning**: Intelligent trip planning with personalized recommendations
