@@ -1,6 +1,6 @@
 # 🌍 Wonderplanner - AI Trip Planner
 
-An intelligent AI-powered travel planning application that generates personalized itineraries, accommodation recommendations, and trip deals using a microservices architecture with liquid glass UI design.
+An intelligent AI-powered by Google ADK and A2A Protcol travel planning application that generates personalized itineraries, accommodation recommendations, and trip deals using a microservices architecture with liquid glass UI design.
 
 
 
